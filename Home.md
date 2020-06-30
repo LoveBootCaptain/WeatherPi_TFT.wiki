@@ -1,12 +1,18 @@
-# WeatherPi_TFT
+# Welcome to WeatherPi_TFT
 
-a weather display for a raspberry pi and a adafruit (featherwing) TFT ili9341 display 
+WeatherPi_TFT is a weather display for a raspberry pi and and nearly every display you could connect to your Pi.
 
-> written with love and in python3.7
+> written with love, pygame and python3.7
+
+That actually means it supports HDMI, SPI, DPI, TFT, LCD or AOLED Displays as long as you can get your Pi's output through that display.
+
+The latest stable Raspberry Pi OS (previously called Raspbian) from May 2020 contains all necessary python packages preinstalled as long as you choose to burn your SD card or USB boot devices as long as you choose "Raspberry Pi OS (32-bit) with desktop and recommended software" and not the stripped down or "lite" version. (maybe it works - but I never tested it with the lite image -> ToDo)
+
+It was initially developed for adafruit's featherwing TFT ili9341 display.
 
 **UPDATE**
 
-WeatherPiTFT now runs on every display size... from the smallest 128x128, 128x160, 240x320, 320x480, 480x640, 480x720, 
+WeatherPi_TFT now runs on every display size... from the smallest 128x128, 128x160, 240x320, 320x480, 480x640, 480x720, 
 480x800 (pimoroni hyperpixel4 or official Raspberry Pi 7" Touchscreen Display), 720x720 (pimoroni hyperpixel4 square) 
 and above. WeatherPiTFT will always be shown in portrait mode but it also works on a landscape configured display 
 (but still in 3x4 centred on your display). The images have a size of 1000x1000px so it should work even on HD monitors
