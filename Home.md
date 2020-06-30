@@ -2,7 +2,7 @@
 
 a weather display for a raspberry pi and a adafruit (featherwing) TFT ili9341 display 
 
-> written with love in python3.7
+> written with love and in python3.7
 
 **UPDATE**
 
@@ -34,12 +34,18 @@ OLD Pics before AA
 
 <a href="https://user-images.githubusercontent.com/753562/85412433-db14fa00-b569-11ea-96c8-77698f12156c.gif"><img src="https://user-images.githubusercontent.com/753562/85412433-db14fa00-b569-11ea-96c8-77698f12156c.gif" alt="Hardware" width="50%" ></a>
 
-### weather icons in 1000x1000px
+## weather icons in 1000x1000px
 thx @erikflowers for his [awesome weather-icons](https://github.com/erikflowers/weather-icons)
 
 >I colored them and put a little glitter on it :)
 
 ![Weather Icons](https://user-images.githubusercontent.com/753562/85412432-db14fa00-b569-11ea-9fa4-f240a9c1e220.gif)
 
-### icons for moonphases
+## icons for moonphases
 moon phase rendering: credits to @miyaichi for his [awesome fork](https://github.com/miyaichi/WeatherPi)
+
+## developed with PyCharm
+> i wrote this app on a mac with PyCharm and tested it quite a while. since it uses only standard python3 modules and libraries 
+it should work on nearly everything that can run python3 and pygame.
+
+![PyCharm IDE by intelliJ jetbrains](https://user-images.githubusercontent.com/753562/85412428-d9e3cd00-b569-11ea-9917-32b360517446.jpg)

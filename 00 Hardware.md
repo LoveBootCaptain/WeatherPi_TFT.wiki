@@ -1,9 +1,6 @@
 ## Hardware and wiring
 
-> i wrote this app on a mac with PyCharm and tested it quite a while. since it uses only standard python3 modules and libraries 
-it should work on nearly everything that can run python3 and pygame.
-
-![PyCharm IDE by intelliJ jetbrains](https://user-images.githubusercontent.com/753562/85412428-d9e3cd00-b569-11ea-9917-32b360517446.jpg)
+<a href="https://user-images.githubusercontent.com/753562/85412418-d81a0980-b569-11ea-91d5-67841ebd0532.jpg"><img src="https://user-images.githubusercontent.com/753562/85412418-d81a0980-b569-11ea-91d5-67841ebd0532.jpg" alt="Hardware"></a>
 
 > this tutorial is basically for running it on a raspberry pi (zero, 1, 2, 3) and a TFT display which matches up 
 with chips like the ones from adafruit. as long as it uses standard spi it should work with the new `dtoverlay`module
