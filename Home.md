@@ -1,10 +1,13 @@
 # WeatherPi_TFT
 
 Working on @pimoroni HyperPixel4 Display and a Raspberry Pi 3 B+
-![Hardware](https://user-images.githubusercontent.com/753562/85412425-d9e3cd00-b569-11ea-9a87-57c09a9328d0.jpg)
+
+<a href="https://user-images.githubusercontent.com/753562/85412425-d9e3cd00-b569-11ea-9a87-57c09a9328d0.jpg"><img src="https://user-images.githubusercontent.com/753562/85412425-d9e3cd00-b569-11ea-9a87-57c09a9328d0.jpg" width="50%" ></a>
 
 Working on @HWHardsoft AZ-Touch-Pi0-Weather with ili9341 Display and a Raspberry Pi Zero W
-![Hardware](https://user-images.githubusercontent.com/753562/85412421-d8b2a000-b569-11ea-84a9-902f4a935fff.jpg)
+
+<a href="https://user-images.githubusercontent.com/753562/85412421-d8b2a000-b569-11ea-84a9-902f4a935fff.jpg"><img src="https://user-images.githubusercontent.com/753562/85412421-d8b2a000-b569-11ea-84a9-902f4a935fff.jpg" width="50%" ></a>
+
 
 
 ## so it all began
