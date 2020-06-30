@@ -11,7 +11,7 @@ Working on @HWHardsoft AZ-Touch-Pi0-Weather with ili9341 Display and a Raspberry
 
 
 ## so it all began
-![Hardware](https://user-images.githubusercontent.com/753562/85412418-d81a0980-b569-11ea-91d5-67841ebd0532.jpg)
+<a href="https://user-images.githubusercontent.com/753562/85412418-d81a0980-b569-11ea-91d5-67841ebd0532.jpg"><img src="https://user-images.githubusercontent.com/753562/85412418-d81a0980-b569-11ea-91d5-67841ebd0532.jpg" alt="Hardware" width="50%" ></a>
 
 
 a weather display for a raspberry pi and a adafruit (featherwing) TFT ili9341 display 
