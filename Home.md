@@ -49,3 +49,4 @@ moon phase rendering: credits to @miyaichi for his [awesome fork](https://github
 it should work on nearly everything that can run python3 and pygame.
 
 ![PyCharm IDE by intelliJ jetbrains](https://user-images.githubusercontent.com/753562/85412428-d9e3cd00-b569-11ea-9917-32b360517446.jpg)
+![PyCharm IDE by intelliJ jetbrains](https://user-images.githubusercontent.com/753562/85412410-d5b7af80-b569-11ea-8b2f-d8ce94099785.jpg)
