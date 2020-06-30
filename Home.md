@@ -26,8 +26,10 @@ without lost of weather image quality.
 
 > written with love in python3.7
 
-![WeatherPi_TFT](https://user-images.githubusercontent.com/753562/85412434-db14fa00-b569-11ea-8078-49ec3ea7b1f9.png)
-![WeatherPi_TFT](https://user-images.githubusercontent.com/753562/85412436-dbad9080-b569-11ea-91e9-574c402e3982.png)
+<a href="https://user-images.githubusercontent.com/753562/85412434-db14fa00-b569-11ea-8078-49ec3ea7b1f9.png"><img src="https://user-images.githubusercontent.com/753562/85412434-db14fa00-b569-11ea-8078-49ec3ea7b1f9.png" alt="WeatherPi_TFT" width="50%" ></a>
+
+<a href="https://user-images.githubusercontent.com/753562/85412436-dbad9080-b569-11ea-91e9-574c402e3982.png"><img src="https://user-images.githubusercontent.com/753562/85412436-dbad9080-b569-11ea-91e9-574c402e3982.png" alt="WeatherPi_TFT" width="50%" ></a>
+
 
 **comes with 2 themes (default and darcula styled)**
 
